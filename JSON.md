@@ -7,7 +7,7 @@
     ]
 }
 ```
-## GET /search
+## GET /search?=
 ```JSON
 {
     "circles": [
