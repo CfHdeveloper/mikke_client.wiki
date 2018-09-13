@@ -22,7 +22,7 @@
                 "name": "緑茶研究会",
                 "image": "https://imageserver.com/12345678/card",
                 "profile": "緑茶好きあつまれ！！！"
-            },
+            }
 }
 ```
 ## GET /circles/:id
@@ -33,11 +33,10 @@
     "day": "",
     "profile": "緑茶好きあつまれ！！！",
     "deescription": "全国大会目指して毎日活動しています。現在部員は...",
-    "fee": 0, //会費なし
+    "fee": 0,
     "members": 140,
-    "location": 1, //xxキャンパス
+    "location": 1,
     "link": {facebook: "ryokutya", twitter: "ryokutya", instagram: "ryokutya_club", homepage: "https://ryokutya.ac.jp"},
-    "created": "",
-    "founded": ""
+    "founded": 2015
 }
 ```
