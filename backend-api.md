@@ -11,18 +11,19 @@
 ```JSON
 {
     "circles": [
-            {
-                "circle_id": "31415926",
-                "name": "国際倶楽部",
-                "image": "https://imageserver.com/31415926/card",
-                "profile": "留学生と日本人でイベントを企画して楽しむ、一番伝統のある国際交流サークルです！"
-            },
-            {
-                "circle_id": "12345678",
-                "name": "緑茶研究会",
-                "image": "https://imageserver.com/12345678/card",
-                "profile": "緑茶好きあつまれ！！！"
-            }
+        {
+            "circle_id": "31415926",
+            "name": "国際倶楽部",
+            "image": "https://imageserver.com/31415926/card",
+            "profile": "留学生と日本人でイベントを企画して楽しむ、一番伝統のある国際交流サークルです！"
+        },
+        {
+            "circle_id": "12345678",
+            "name": "緑茶研究会",
+            "image": "https://imageserver.com/12345678/card",
+            "profile": "緑茶好きあつまれ！！！"
+        }
+    ]    
 }
 ```
 ## GET /circles/:id
@@ -36,7 +37,12 @@
     "fee": 0,
     "members": 140,
     "location": 1,
-    "link": {facebook: "ryokutya", twitter: "ryokutya", instagram: "ryokutya_club", homepage: "https://ryokutya.ac.jp"},
+    "link": {
+        "facebook": "ryokutya",
+        "twitter": "ryokutya",
+        "instagram": "ryokutya_club",
+        "homepage": "https://ryokutya.ac.jp"
+    },
     "founded": 2015
 }
 ```
