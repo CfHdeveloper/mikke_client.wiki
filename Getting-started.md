@@ -18,3 +18,9 @@ curl http://localhost:3000
 ```
 docker-compose exec rails hogepiyo
 ```
+## ex. fin
+```
+docker-compose down
+exit
+vagrant halt
+```
