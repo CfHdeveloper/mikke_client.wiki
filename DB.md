@@ -17,6 +17,31 @@
 |contact|str|連絡先|twitterDMにて|
 |link|array|snsリンク|{twitter: hoge, facebook: piyo}|
 |owner|str|代表者|田中 太郎|
+### sns_link
+|key|type|
+|:---|:---|
+|id|int|
+|facebook|str|
+|twitter|str|
+|instagtam|str|
+|homepage|str|
+### frequency
+|id|status|
+|:---|:---|
+|0|週1回以下|
+|1|週2,3回|
+|2|週4回以上|
+### fee
+|id|status|
+|:---|:---|
+|0|会費なし|
+|1|会費あり|
+### location
+|id|status|
+|:---|:---|
+|0|豊中|
+|1|吹田|
+|2|箕面|
 ---
 ### 画像
 + card-big
