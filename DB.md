@@ -12,7 +12,8 @@
 |members|int|部員数|120|
 |location|int|活動場所|1（吹田）|
 |views|int|ページの閲覧数|45|
-|updated_at|date|ページ作成日|2019-03-15|
+|created_at|date|ページ作成日|2019-03-15|
+|updated_at|date|ページ更新日|2019-03-15|
 |founded|int|サークル設立日|2012|
 |contact|str|連絡先|twitterDMにて|
 |link|array|snsリンク|{twitter: hoge, facebook: piyo}|
