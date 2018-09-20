@@ -1,10 +1,10 @@
 ## GET /categories
 ```JSON
 {
-    "categories": [
-        {"sports": ["soccer", "baseball", "basketball"] },
-        {"volunteer": ["ecology", "education", "re-use"] }
-    ]
+    "categories": {
+        "sports": ["soccer", "baseball", "basketball"] ,
+        "volunteer": ["ecology", "education", "re-use"]
+    }
 }
 ```
 ## GET /search?=
